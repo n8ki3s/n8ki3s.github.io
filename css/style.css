@@ -75,7 +75,7 @@ h1 {
 .floor-head { display: grid; gap: 8px; margin-bottom: 32px; }
 .floor-title { grid-column: 1 / -1; margin: 0 0 8px; font-family: var(--display); font-weight: 700; font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.02em; }
 .floor-sub { margin: 0; font-size: 13px; font-weight: 700; }
-.floor-lead { margin: 0; max-width: 64em; color: var(--sub); font-size: 14px; text-wrap: pretty; }
+.floor-lead { margin: 0; color: var(--sub); font-size: 14px; }
 
 /* journey table */
 .journey { border: 2px solid var(--rule); background: var(--white); }
