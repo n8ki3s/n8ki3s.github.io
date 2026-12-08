@@ -21,6 +21,8 @@ body {
   line-height: 1.6;
   word-break: keep-all;
 }
+p, li, dd, figcaption { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
 a { color: inherit; text-decoration: none; }
 section[id], aside[id], footer[id] { scroll-margin-top: 80px; }
 
@@ -74,7 +76,7 @@ h1 {
 .floor-head { display: grid; grid-template-columns: 1fr 2fr; gap: 8px 24px; margin-bottom: 32px; align-items: end; }
 .floor-title { grid-column: 1 / -1; margin: 0 0 8px; font-family: var(--display); font-weight: 700; font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.02em; }
 .floor-sub { margin: 0; font-size: 13px; font-weight: 700; }
-.floor-lead { margin: 0; color: var(--sub); font-size: 14px; text-align: right; }
+.floor-lead { margin: 0; justify-self: end; max-width: 48em; color: var(--sub); font-size: 14px; text-align: left; }
 
 /* journey table */
 .journey { border: 2px solid var(--rule); background: var(--white); }
@@ -160,7 +162,7 @@ a.card-foot { color: var(--blue); }
   .cards, .tools { grid-template-columns: 1fr; }
   .tools > div + div { border-left: 0; border-top: 1.5px solid var(--rule); }
   .floor-head { grid-template-columns: 1fr; }
-  .floor-lead { text-align: left; }
+  .floor-lead { justify-self: start; }
   .contact { grid-template-columns: 1fr; }
 }
 
